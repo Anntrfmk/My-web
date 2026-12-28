@@ -3,7 +3,8 @@
     padding: 0;
     box-sizing: border-box;
 }
-.block .text {
+.block .text,
+.block .big_text {
   font-family: system-ui, -apple-system, sans-serif !important;
   color: #ffffff !important;
   font-size: revert !important;
