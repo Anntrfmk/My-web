@@ -1,61 +1,46 @@
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
-body {
+.block .text {
+  font-family: system-ui, -apple-system, sans-serif !important;
+  color: #ffffff !important;
+  font-size: revert !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+body{
     margin: 0;
-    background-color: #002E4B; /* Тепер фон завжди темно-синій на всю сторінку */
+    
 }
-
-.navbar-toggler {
-    border-color: azure;
+.navbar-toggler{
+    border-color:azure;
 }
-
-.nav-item {
-    display: flex;
-    align-items: end;
+.nav-item{
+    display:flex;
+    align-items:end;
 }
-
-.block {
+.block{
     background-color: #002E4B;
-    min-height: calc(100vh - 70px); /* Висота екрана мінус шапка */
+    min-height: 100vh;
     width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-}
-
-.hero {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 50px;
-    max-width: 1100px;
-    width: 100%;
-}
-
-.hero-text-block {
     display: flex;
     flex-direction: column;
-    gap: 15px;
-    max-width: 600px; /* Щоб текст не вилазив за межі екрана */
+    align-items: center; 
+    justify-content: center;
 }
-
-.big_text {
+.about{
+    display: flex;
+   justify-content:end;
+    padding: 10px;
+    gap: 10px;
+}
+.text{
     color: azure;
-    font-family: 'Bitcount Ink', sans-serif;
-    font-size: 64px; /* Зменшили зі 100px, щоб заголовок вміщувався поруч із фото */
-    line-height: 1.1;
-    margin: 0;
-}
-
-.text {
-    font-size: 1.25rem;
-    color: #cbd5e1;
-    margin: 0;
+    font-family: Bitcount Ink;
+    margin-left: 16px;
+    margin-top: 30px;
 }
 .big_text{
     color: azure;
@@ -121,8 +106,7 @@ body {
     flex: 1;
     max-width: 400px;
 }
-
-input, textarea{
+ input, textarea{
     margin: 5px;
     padding: 10px;
     font-size: 200px;
@@ -142,7 +126,6 @@ button{
     height: 350px;
     width: 350px;
 }
-
 .card-body{
     background-color:#002E4B;
     color:#88e0eb;
@@ -169,7 +152,7 @@ button{
     border-radius:10px;
 }
 
-@media screen  and (max-width: 480px) {
+@media screen and (max-width: 480px){
     .block{
     overflow-x: hidden;
     background-color: #002E4B;
